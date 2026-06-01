@@ -1,0 +1,5 @@
+const eventos = [
+ "Seca prolongada",
+ "Praga na lavoura",
+ "Incentivo para energia solar"
+];
